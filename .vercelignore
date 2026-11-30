@@ -1,0 +1,12 @@
+**/node_modules
+**/.env
+**/.env.*
+!**/.env.example
+**/*.db
+**/__pycache__
+**/.pytest_cache
+**/venv
+frontend-web/dist
+frontend-mobile
+.mokata
+.claude
